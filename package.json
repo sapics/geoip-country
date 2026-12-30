@@ -1,6 +1,6 @@
 {
   "name": "geoip-country",
-  "version": "5.0.202612260319",
+  "version": "5.0.202612300343",
   "description": "Quick country lookup from IP address",
   "keywords": [
     "geo",
